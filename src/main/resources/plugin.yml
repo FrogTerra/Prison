@@ -1,0 +1,12 @@
+name: Prison
+version: '${project.version}'
+description: A prison plugin
+main: me.FrogTerra.Prison.Prison
+api-version: '1.21.8'
+author: FrogTerra
+commands:
+  prison:
+    description: Main Prison command
+    usage: /<command>
+    permission: prison.admin
+    aliases: [pr]

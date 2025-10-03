@@ -1,0 +1,10 @@
+Playercount: 0
+
+# Messages
+messages:
+  prefix: "<gold>[WorldGen]</gold>"
+  world-created: "<green>World '{world}' has been created!</green>"
+  teleported-to-planet: "<green>Teleported to planet {planet}!</green>"
+  planet-not-found: "<red>Planet {planet} not found!</red>"
+  world-not-found: "<red>World '{world}' not found!</red>"
+  no-permission: "<red>You don't have permission to use this command!</red>"
